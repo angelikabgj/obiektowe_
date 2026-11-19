@@ -1,0 +1,14 @@
+log.level=INFO
+sensors.log_file=sensors.log
+
+ph_min=4.0
+ph_max=9.0
+ph_file=ph_measurements.txt
+
+no3_min=0.0
+no3_max=300.0
+no3_file=no3_measurements.txt
+
+temp_min=0.0
+temp_max=40.0
+sensors_file=sensors.txt
