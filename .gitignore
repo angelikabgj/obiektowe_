@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/coverage_analysis.bat
+/CoverageReport-2026-11-26-18h38m31s

@@ -3,6 +3,7 @@
 #include <vector>
 #include <fstream>
 #include <sstream>
+#include <ostream>
 #include "Logger.h"
 
 class Sensor {
@@ -15,4 +16,10 @@ public:
     virtual ~Sensor() = default;
     virtual void read_data(const std::string& file) = 0;
     double getLatest() const { return latest; }
+    const std::string& getName() const { return name; }
+
+    friend std::ostream& operator<<(std::ostream& os, const Sensor& sensor) {
+        os << sensor.name;
+        return os;
+    }
 };
